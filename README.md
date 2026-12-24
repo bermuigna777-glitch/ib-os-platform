@@ -8,13 +8,11 @@ IB_OS reúne escritura, investigación, tecnología y el desarrollo de **PROMIS*
 
 ## Tecnologías
 
-- HTML5
-- Tailwind CSS mediante CDN
-- Google Fonts
+- HTML5 y CSS, sin dependencias externas
 
 ## Estructura
 
-- `index.html`: página principal del proyecto.
+- `index.html`: página única con la biografía y los textos completos, por secciones.
 - `README.md`: documentación general del repositorio.
 
 ## Ejecución local
