@@ -20,7 +20,9 @@
     background: var(--fondo);
     color: var(--texto);
   }
-  h1 { margin: 0 0 1.5rem; font-size: clamp(2.25rem, 9vw, 3.5rem); line-height: 1.1; font-weight: normal; }
+  .titular { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem 1.75rem; margin-bottom: 2rem; }
+  .titular img { width: 10rem; height: 10rem; }
+  h1 { margin: 0; font-size: clamp(2.25rem, 9vw, 3.5rem); line-height: 1.1; font-weight: normal; }
   h2 { margin: 0 0 2rem; font-size: clamp(1.9rem, 7vw, 2.5rem); line-height: 1.2; font-weight: normal; }
   h3 { margin: 0 0 .25rem; font-size: 1.3rem; line-height: 1.35; }
   p { margin: 0 0 1.1rem; }
@@ -39,7 +41,10 @@
 <body>
 
 <header class="inicio">
-  <h1>Ignacio Bermúdez</h1>
+  <div class="titular">
+    <img src="imagenes/ignacio-bermudez.webp" alt="Retrato de Ignacio Bermúdez" width="500" height="500">
+    <h1>Ignacio Bermúdez</h1>
+  </div>
   <div class="biografia">
     <p>Ignacio Daniel Bermúdez es escritor, editor, corrector literario e ingeniero de <i>prompts</i>. Vive en Mendoza, Argentina. Ha publicado siete obras en el país y trabaja en PROMIS, una novela sobre vigilancia, criptografía y sistemas de información.</p>
     <p>Como editor independiente, corrige y edita textos literarios y profesionales. Acompaña a nuevos autores en la estructura narrativa, la voz, el ritmo y la precisión léxica, desde la idea hasta la publicación. También diseña <i>prompts</i> para aplicar la inteligencia artificial a la escritura y la edición, y participa en presentaciones de libros, ciclos culturales y encuentros literarios.</p>

@@ -13,6 +13,7 @@ IB_OS reúne escritura, investigación, tecnología y el desarrollo de **PROMIS*
 ## Estructura
 
 - `index.html`: página única con la biografía y los textos completos, por secciones.
+- `imagenes/`: retratos de la página.
 - `README.md`: documentación general del repositorio.
 
 ## Ejecución local
