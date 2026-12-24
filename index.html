@@ -31,6 +31,7 @@
   figure { margin: 0 0 2rem; max-width: 20rem; }
   figure img { display: block; width: 100%; height: auto; }
   figcaption { margin-top: .5rem; font-size: 1rem; line-height: 1.4; }
+  .mezcla { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
   .hueco { display: grid; place-items: center; aspect-ratio: 4 / 5; border: 2px dashed; text-align: center; }
   .pendiente { font-style: italic; }
 </style>
@@ -60,11 +61,25 @@
 
 <section class="ciencia">
   <h2>Artículos científicos</h2>
+  <figure>
+    <div class="hueco pendiente">[Pendiente: retrato]</div>
+    <figcaption>Alexander Fleming, descubridor de la penicilina. <span class="pendiente">[Pendiente: autor, año y licencia]</span></figcaption>
+  </figure>
   <p class="pendiente">[Pendiente: textos]</p>
 </section>
 
 <section class="tecnologia">
   <h2>Artículos tecnológicos</h2>
+  <div class="mezcla">
+  <figure>
+    <div class="hueco pendiente">[Pendiente: retrato]</div>
+    <figcaption>Ada Lovelace. <span class="pendiente">[Pendiente: autor, año y licencia]</span></figcaption>
+  </figure>
+  <figure>
+    <div class="hueco pendiente">[Pendiente: retrato]</div>
+    <figcaption>Alan Turing. <span class="pendiente">[Pendiente: autor, año y licencia]</span></figcaption>
+  </figure>
+  </div>
   <p class="pendiente">[Pendiente: textos]</p>
 </section>
 
