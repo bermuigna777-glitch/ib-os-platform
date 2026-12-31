@@ -31,7 +31,9 @@
   .biografia { border: 2px solid; padding: 1.5rem; }
   .fecha { font-size: 1rem; }
   figure { margin: 0 0 2rem; max-width: 20rem; }
-  figure img { display: block; width: 100%; height: auto; }
+  .ancha { max-width: none; }
+  .media { max-width: 30rem; }
+  figure img, figure video { display: block; width: 100%; height: auto; }
   figcaption { margin-top: .5rem; font-size: 1rem; line-height: 1.4; }
   .mezcla { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
   .hueco { display: grid; place-items: center; aspect-ratio: 4 / 5; border: 2px dashed; text-align: center; }
@@ -68,6 +70,9 @@
 
 <section class="ciencia">
   <h2>Artículos científicos</h2>
+  <figure class="ancha">
+    <video src="imagenes/agujero-negro.mp4" poster="imagenes/agujero-negro.webp" width="1280" height="720" autoplay muted loop playsinline controls aria-label="Animación de un agujero negro rodeado por un disco de materia dorada y azul"></video>
+  </figure>
   <figure>
     <div class="hueco pendiente">[Pendiente: ilustración]</div>
     <figcaption>Alexander Fleming, descubridor de la penicilina. <span class="pendiente">[Pendiente: autor de la ilustración]</span></figcaption>
@@ -77,6 +82,9 @@
 
 <section class="tecnologia">
   <h2>Artículos tecnológicos</h2>
+  <figure class="media">
+    <img src="imagenes/vigilancia.webp" alt="Peatones en una avenida con la cordillera al fondo, bajo una cámara, drones, policías y una pantalla de reconocimiento facial" width="840" height="941" loading="lazy">
+  </figure>
   <div class="mezcla">
   <figure>
     <div class="hueco pendiente">[Pendiente: ilustración]</div>
@@ -97,6 +105,9 @@
 
 <section class="cuentos">
   <h2>Cuentos cortos</h2>
+  <figure class="media">
+    <img src="imagenes/luna.webp" alt="Un hombre sentado sobre una roca mira una luna enorme y agrietada al atardecer" width="819" height="941" loading="lazy">
+  </figure>
   <!-- Al recibir la ilustración, sustituir el hueco por:
        <img src="imagenes/borges.jpg" alt="Retrato de Jorge Luis Borges" width="..." height="..."> -->
   <figure>
@@ -108,6 +119,9 @@
 
 <section class="critica">
   <h2>Crítica literaria</h2>
+  <figure class="ancha">
+    <img src="imagenes/panoptico.webp" alt="Un hombre camina por una calle arbolada entre una estatua con los ojos cubiertos por una franja roja, cámaras y un café con lectores; al fondo, la torre de un panóptico" width="1536" height="1024" loading="lazy">
+  </figure>
   <figure>
     <div class="hueco pendiente">[Pendiente: ilustración]</div>
     <figcaption>Thomas Pynchon. <span class="pendiente">[Pendiente: autor de la ilustración]</span></figcaption>
@@ -120,5 +134,11 @@
 </section>
 
 </main>
+<script>
+  // Quien pide menos movimiento en su sistema ve el video detenido
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('video').forEach(v => { v.autoplay = false; v.pause(); });
+  }
+</script>
 </body>
 </html>
