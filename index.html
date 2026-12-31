@@ -29,14 +29,12 @@
   p:last-child { margin-bottom: 0; }
   article + article { margin-top: 3.5rem; }
   .biografia { border: 2px solid; padding: 1.5rem; }
+  .subtitulo { font-style: italic; }
   .fecha { font-size: 1rem; }
   figure { margin: 0 0 2rem; max-width: 20rem; }
   .ancha { max-width: none; }
   .media { max-width: 30rem; }
   figure img, figure video { display: block; width: 100%; height: auto; }
-  figcaption { margin-top: .5rem; font-size: 1rem; line-height: 1.4; }
-  .mezcla { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-  .hueco { display: grid; place-items: center; aspect-ratio: 4 / 5; border: 2px dashed; text-align: center; }
   .pendiente { font-style: italic; }
 </style>
 </head>
@@ -73,10 +71,6 @@
   <figure class="ancha">
     <video src="imagenes/agujero-negro.mp4" poster="imagenes/agujero-negro.webp" width="1280" height="720" autoplay muted loop playsinline controls aria-label="Animación de un agujero negro rodeado por un disco de materia dorada y azul"></video>
   </figure>
-  <figure>
-    <div class="hueco pendiente">[Pendiente: ilustración]</div>
-    <figcaption>Alexander Fleming, descubridor de la penicilina. <span class="pendiente">[Pendiente: autor de la ilustración]</span></figcaption>
-  </figure>
   <p class="pendiente">[Pendiente: textos]</p>
 </section>
 
@@ -85,16 +79,6 @@
   <figure class="media">
     <img src="imagenes/vigilancia.webp" alt="Peatones en una avenida con la cordillera al fondo, bajo una cámara, drones, policías y una pantalla de reconocimiento facial" width="840" height="941" loading="lazy">
   </figure>
-  <div class="mezcla">
-  <figure>
-    <div class="hueco pendiente">[Pendiente: ilustración]</div>
-    <figcaption>Ada Lovelace. <span class="pendiente">[Pendiente: autor de la ilustración]</span></figcaption>
-  </figure>
-  <figure>
-    <div class="hueco pendiente">[Pendiente: ilustración]</div>
-    <figcaption>Alan Turing. <span class="pendiente">[Pendiente: autor de la ilustración]</span></figcaption>
-  </figure>
-  </div>
   <p class="pendiente">[Pendiente: textos]</p>
 </section>
 
@@ -108,23 +92,85 @@
   <figure class="media">
     <img src="imagenes/luna.webp" alt="Un hombre sentado sobre una roca mira una luna enorme y agrietada al atardecer" width="819" height="941" loading="lazy">
   </figure>
-  <!-- Al recibir la ilustración, sustituir el hueco por:
-       <img src="imagenes/borges.jpg" alt="Retrato de Jorge Luis Borges" width="..." height="..."> -->
-  <figure>
-    <div class="hueco pendiente">[Pendiente: ilustración]</div>
-    <figcaption>Jorge Luis Borges. <span class="pendiente">[Pendiente: autor de la ilustración]</span></figcaption>
-  </figure>
-  <p class="pendiente">[Pendiente: textos]</p>
+  <article>
+    <h3>La bomba de la intolerancia</h3>
+    <p class="subtitulo">Un cuento satírico sobre el miedo, los prejuicios y la estupidez humana.</p>
+    <p>En una ciudad donde todo el mundo desconfiaba de todo el mundo, vivía Abdul, un hombre musulmán que había llegado de lejos con una maleta, tres camisas, un Corán y una extraordinaria capacidad para meterse en problemas.</p>
+    <p>Abdul estaba harto.</p>
+    <p>Harto de que lo miraran en el autobús, de que el vecino cambiara de acera cuando lo veía y de que en el supermercado una señora escondiera la cartera debajo del abrigo cada vez que él se acercaba a las góndolas.</p>
+    <p>Una mañana decidió hacer algo verdaderamente espectacular.</p>
+    <p>Quería poner una bomba.</p>
+    <p>No porque odiara a nadie en particular, sino porque había llegado a la conclusión de que la sociedad necesitaba un acontecimiento que la obligara a reflexionar. Su problema era que Abdul tenía una imaginación desproporcionada y un presupuesto bastante limitado.</p>
+    <p>Aquella tarde apareció en una plaza con un paquete sospechoso.</p>
+    <p>Lo dejó junto a una estatua y se marchó caminando con una solemnidad que había ensayado frente al espejo.</p>
+    <p>A los pocos minutos, alguien descubrió el paquete.</p>
+    <p>—¡Una bomba! —gritó un hombre.</p>
+    <p>La palabra recorrió la plaza con más velocidad que cualquier noticia verdadera.</p>
+    <p>Una mujer abandonó el coche con el motor encendido. Un vendedor de periódicos se escondió detrás de su propio quiosco. Un político que inauguraba una fuente se marchó sin terminar el discurso, aunque aprovechó para anunciar que la situación confirmaba sus advertencias sobre la seguridad nacional.</p>
+    <p>Llegaron los policías.</p>
+    <p>Llegaron los periodistas.</p>
+    <p>Llegaron tres expertos en terrorismo que, hasta aquella mañana, se dedicaban a comentar fútbol en televisión.</p>
+    <p>La plaza quedó evacuada.</p>
+    <p>Un periodista se acercó a la cámara y pronunció:</p>
+    <p>—Estamos ante una amenaza de características posiblemente internacionales. Las autoridades investigan la presencia de un individuo de aspecto extranjero.</p>
+    <p>El individuo de aspecto extranjero era Abdul.</p>
+    <p>Lo detuvieron en una cafetería mientras intentaba explicar al camarero que quería un café con leche.</p>
+    <p>—¿Reconoce usted este paquete? —preguntó el inspector.</p>
+    <p>Abdul bajó la cabeza.</p>
+    <p>—Sí.</p>
+    <p>—¿Es suyo?</p>
+    <p>—Sí.</p>
+    <p>—¿Contiene un artefacto explosivo?</p>
+    <p>Abdul dudó.</p>
+    <p>—Bueno... depende de lo que entienda usted por explosivo.</p>
+    <p>El inspector palideció.</p>
+    <p>Llamaron al equipo especializado. Los técnicos examinaron el objeto con una prudencia casi religiosa. Finalmente, uno de ellos abrió el paquete.</p>
+    <p>Dentro había una bomba de juguete.</p>
+    <p>Una bomba de plástico rojo, con una pequeña mecha de tela, fabricada para una tienda infantil y acompañada por una etiqueta que decía:</p>
+    <p>«¡Diversión garantizada! No apto para menores de tres años».</p>
+    <p>El silencio fue absoluto.</p>
+    <p>—¿Esto es una broma? —preguntó el inspector.</p>
+    <p>—No exactamente —respondió Abdul—. Era una metáfora.</p>
+    <p>El inspector lo miró sin comprender.</p>
+    <p>—¿Una metáfora?</p>
+    <p>—Sí. Quería hacer explotar los prejuicios.</p>
+    <p>El periodista, que todavía estaba transmitiendo en directo, se acercó al objeto.</p>
+    <p>—Último momento: las autoridades descartan que el artefacto tuviera capacidad destructiva. Se trataría de un dispositivo de carácter lúdico.</p>
+    <p>Al día siguiente, los periódicos publicaron titulares contradictorios.</p>
+    <p>EL TERRORISMO SE VUELVE INFANTIL.</p>
+    <p>DESARTICULADA UNA RED DE JUGUETERÍA RADICAL.</p>
+    <p>UN SOSPECHOSO MUSULMÁN Y UNA BOMBA DE PLÁSTICO: ¿AMENAZA O PROVOCACIÓN?</p>
+    <p>El ministro del Interior convocó una conferencia de prensa.</p>
+    <p>—No debemos bajar la guardia —declaró—. Que la bomba fuera de juguete no significa que el peligro también lo fuera.</p>
+    <p>Un diputado pidió prohibir los juguetes importados.</p>
+    <p>Otro propuso crear una comisión parlamentaria para investigar la radicalización de las jugueterías.</p>
+    <p>Una asociación de padres exigió que los muñecos fueran sometidos a controles ideológicos.</p>
+    <p>Abdul, mientras tanto, fue liberado.</p>
+    <p>Al salir de la comisaría, encontró a un hombre que lo esperaba con una cámara.</p>
+    <p>—¿Se arrepiente de lo ocurrido?</p>
+    <p>—Me arrepiento de haber comprado la bomba.</p>
+    <p>—¿Por qué?</p>
+    <p>—Porque era de mala calidad. Ni siquiera consiguió que explotara una conversación inteligente.</p>
+    <p>El periodista sonrió.</p>
+    <p>—¿Y qué piensa hacer ahora?</p>
+    <p>Abdul miró hacia la plaza, donde los técnicos todavía examinaban la estatua por precaución.</p>
+    <p>—Voy a comprar una bomba más grande.</p>
+    <p>El periodista abrió los ojos.</p>
+    <p>Abdul sacó de su bolsillo un pequeño globo de cumpleaños.</p>
+    <p>—De estas. Son para una fiesta.</p>
+    <p>El periodista no se rio.</p>
+    <p>Llamó inmediatamente a la policía.</p>
+    <p>Y así fue como Abdul descubrió que en aquella ciudad había algo mucho más peligroso que una bomba de juguete: una sociedad capaz de convertir cualquier objeto en una amenaza cuando antes había decidido quién debía sostenerlo.</p>
+    <p>La bomba nunca explotó.</p>
+    <p>Los prejuicios, en cambio, siguieron funcionando perfectamente.</p>
+    <p>FIN.</p>
+  </article>
 </section>
 
 <section class="critica">
   <h2>Crítica literaria</h2>
   <figure class="ancha">
     <img src="imagenes/panoptico.webp" alt="Un hombre camina por una calle arbolada entre una estatua con los ojos cubiertos por una franja roja, cámaras y un café con lectores; al fondo, la torre de un panóptico" width="1536" height="1024" loading="lazy">
-  </figure>
-  <figure>
-    <div class="hueco pendiente">[Pendiente: ilustración]</div>
-    <figcaption>Thomas Pynchon. <span class="pendiente">[Pendiente: autor de la ilustración]</span></figcaption>
   </figure>
   <article>
     <h3>Manifiesto de escritura</h3>
